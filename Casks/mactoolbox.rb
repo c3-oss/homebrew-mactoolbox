@@ -8,7 +8,7 @@ cask "mactoolbox" do
   homepage "https://github.com/c3-oss/mactoolbox"
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "MacToolbox.app"
 
