@@ -1,6 +1,6 @@
 cask "mactoolbox" do
-  version "0.2.2"
-  sha256 "573ddd343f57844ddc2b02761ff521593a812b63b3b04b50579cf36f37d5eb62"
+  version "0.3.0"
+  sha256 "409aa98c66160641f78e2c41f5e17a5ca8c4aa012b7b696dbeef62ae348f5059"
 
   url "https://github.com/c3-oss/mactoolbox/releases/download/v#{version}/MacToolbox-#{version}-universal.dmg"
   name "MacToolbox"
