@@ -4,7 +4,7 @@ cask "mactoolbox" do
 
   url "https://github.com/c3-oss/mactoolbox/releases/download/v#{version}/MacToolbox-#{version}-universal.dmg"
   name "MacToolbox"
-  desc "Swiss Army knife for macOS"
+  desc "Swiss Army knife for everyday tasks"
   homepage "https://github.com/c3-oss/mactoolbox"
 
   auto_updates true
